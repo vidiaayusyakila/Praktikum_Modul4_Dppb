@@ -1,0 +1,9 @@
+*Mengapa saat Universitas dihapus, objek Mahasiswa masih ada?
+Karena hubungan agregasi bersifat lemah (independen).
+Objek Mahasiswa tidak bergantung pada objek Universitas.
+Meskipun Universitas dihapus, Mahasiswa tetap bisa eksis sendiri.
+
+*Mengapa saat Mobil dihapus, Mesin juga dianggap tidak berguna?
+Karena hubungan komposisi bersifat kuat (dependent).
+Objek Mesin dibuat di dalam Mobil, sehingga hidup dan matinya bergantung pada Mobil.
+Jika Mobil dihapus, Mesin tidak akan digunakan lagi.

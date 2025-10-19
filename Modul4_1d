@@ -1,0 +1,5 @@
+//Mengapa inheritance membuat kode lebih efisien dalam aplikasi besar
+Inheritance membuat kode lebih efisien karena memungkinkan 
+  penggunaan ulang kode, memudahkan pemeliharaan, menjaga 
+  struktur program tetap rapi, dan mempermudah pengembangan 
+  sistem besar.

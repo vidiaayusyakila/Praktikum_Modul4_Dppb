@@ -1,0 +1,5 @@
+Analisis perbedaan hasil antara pewarisan langsung dan overriding
+* Kode A menunjukkan inheritance murni (tanpa override).
+* Kode B menunjukkan inheritance dengan override 
+  (method overriding), yaitu method jalan() diganti 
+  perilakunya agar sesuai dengan jenis kendaraan.

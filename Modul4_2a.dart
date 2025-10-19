@@ -1,0 +1,25 @@
+class RekeningBank {
+ double _saldo = 0; 
+ void setor(double jumlah) {
+ _saldo += jumlah;
+ }
+ void tarik(double jumlah) {
+ if (_saldo >= jumlah) {
+ _saldo -= jumlah;
+ } else {
+ print("Saldo tidak cukup!");
+ }
+ }
+ double get saldo => _saldo;
+}
+void main() {
+ var r = RekeningBank();
+ r.setor(1000);
+ print("Saldo: ${r.saldo}");
+ r.tarik(500);
+ print("Saldo: ${r.saldo}");
+}
+
+//Saat r.setor(1000), saldo bertambah menjadi 1000.
+//Saat r.tarik(500), saldo berkurang menjadi 500.
+//Program berjalan normal tanpa error.

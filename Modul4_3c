@@ -1,0 +1,4 @@
+//Polimorfisme membuat kode lebih fleksibel karena 
+memungkinkan satu referensi (seperti Pegawai) digunakan 
+untuk berbagai objek turunan yang memiliki perilaku berbeda 
+tanpa perlu mengubah struktur kode utama.//

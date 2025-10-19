@@ -1,0 +1,4 @@
+//Mengapa enkapsulasi penting untuk keamanan data?
+Enkapsulasi penting karena melindungi data agar tidak bisa 
+diakses atau diubah secara langsung dari luar kelas, 
+sehingga menjaga keamanan dan konsistensi nilai di dalam program.
